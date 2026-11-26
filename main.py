@@ -7,7 +7,7 @@ MAKEFUN_OUTPUT_DIR.
 
 import os
 
-ENTRY = "Sorry \u2014 I heard \u2018play jazz\u2019 as \u2018order twelve pizzas.\u2019 In my defence, you did sound deliciously indecisive."
+ENTRY = "Sorry \u2014 I heard \u2018play jazz\u2019 as \u2018order twelve pizzas.\u2019 In my defence, you did sound deliciously indecisive. They\u2019re on their way."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/tmp/out")
